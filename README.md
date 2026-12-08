@@ -17,6 +17,7 @@ and building standout apps, web interfaces, and interactive demos.
 | :--- | :--- |
 | [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |
 | [`gemini-frontend-design`](skills/gemini-frontend-design) | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesigning web interfaces. |
+| [`nano-banana-parallax`](skills/nano-banana-parallax) | Build scroll-driven 4K multi-plane 2.5D parallax storytelling websites using Gemini Nano Banana 3's native transparency, a Node.js + sharp RGBA pipeline, and Playwright pixel-contrast QA. |
 
 ### Performance
 
@@ -29,6 +30,11 @@ and building standout apps, web interfaces, and interactive demos.
   frontend design. Our evaluations found that users prefer frontend designs
   generated with this skill over frontend designs with no skills 67% of the
   time, and 75% of the time against popular third-party frontend design skills.
+- **`nano-banana-parallax`**: Built for Gemini Nano Banana 3, the first Nano
+  Banana model with native image transparency. Tested extensively for layout
+  consistency, unobstructed subjects, WCAG contrast, and automated Playwright
+  QA. Focuses on photography-driven storytelling sites by default; if needed,
+  ask your agent to build out extra pages like checkout flows.
 
 ## Installation
 
@@ -41,6 +47,7 @@ preferred AI coding assistants and package managers:
 # Install a specific skill (recommended)
 npx skills add google-gemini/demolab --skill deep-research
 npx skills add google-gemini/demolab --skill gemini-frontend-design
+npx skills add google-gemini/demolab --skill nano-banana-parallax
 
 # Interactively browse and install skills
 npx skills add google-gemini/demolab --list
@@ -52,6 +59,7 @@ npx skills add google-gemini/demolab --list
 # Install a specific skill (recommended)
 npx ctx7 skills install /google-gemini/demolab deep-research
 npx ctx7 skills install /google-gemini/demolab gemini-frontend-design
+npx ctx7 skills install /google-gemini/demolab nano-banana-parallax
 
 # Interactively browse and install skills
 npx ctx7 skills install /google-gemini/demolab
